@@ -1,0 +1,24 @@
+# 运行时产生的私人数据，一律不要提交
+control/
+runs/
+ledger.json
+listcards*.json
+readback*.json
+all-cards*.json
+kb.json
+known.txt
+params.json
+inventory.json
+targets.json
+evidence*.json
+acceptance.*
+filing-evidence/
+privacy/
+
+# 本地环境
+.env*
+node_modules/
+*.log
+*.tap
+.DS_Store
+Thumbs.db

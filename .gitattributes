@@ -1,0 +1,3 @@
+# 测试会按原样比对换行，所有文本统一用 LF
+* text=auto eol=lf
+*.skill binary
